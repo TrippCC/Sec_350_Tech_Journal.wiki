@@ -1,0 +1,49 @@
+## Configuration of fw01
+
+make sure you have 3 network adapters and they are connected in this order 
+1: WAN
+2: DMZ
+3: LAN
+
+log in to fw01 using the default vyos credentials: vyos/Ch@mpl@1n!21
+
+### Configuring the hostname of fw01
+this is where the process of using "configure", statement, "commit", "save", "exit" is essential
+
+setting hostname:
+
+configure
+set system host-name fw1-yourname
+commit
+save
+exit 
+
+### Configuring the network adapters on fw01
+use the "show interfaces" command to show you all the interface on the system
+
+eth0 might be setup to use dhcp, if so use:
+configure 
+delete interfaces ethernet eth0 address dhcp
+set interfaces ethernet eth0 address 10.0.17.x/24
+commit
+save
+exit
+
+use the set command above to set the other interfaces
+
+another helpful command is:
+
+set interfaces ethernet eth0 description "Insert description of interface here"
+
+when you use "show interfaces" again your description should show.
+
+finally you must set the gateway:
+
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+set system name [TAB]
+set system name-server 10.0.17.2
+commit
+save
+exit
+
+
