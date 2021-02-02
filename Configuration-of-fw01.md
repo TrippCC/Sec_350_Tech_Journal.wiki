@@ -46,4 +46,22 @@ commit
 save
 exit
 
+### Configuring fw01 for NAT and DNZ Forwarding on fw01:
+
+configure
+set nat source rule 10 description “NAT FROM DMZ to WAN”
+set nat source rule 10 outbound-interface eth0
+set nat source rule 10 source address 172.16.50.0/29
+set nat source rule 10 translation address masquerade
+commit
+save
+
+show nat source rule 10 
+
+set service dns forwarding listen-address address_of_DMZ_Adapter_on_fw01
+set service dns forwarding allow-from address_of_DMZ_network/netmask
+commit 
+save
+
+
 
