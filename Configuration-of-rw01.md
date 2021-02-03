@@ -22,11 +22,19 @@ make sure to save
 then go to the web browser and search at your leisure.
 
 ### Accessing httpd on web01
+
 go the advanced network configuration
+
 go to the connection name > IPv4 settings > routes
+
 add a new route:
+
 Address: 172.16.50.0
+
 Netmask: 255.255.255.248
+
 Gateway: 10.0.17.1xx (the last 2 numbers of the IP address of the connection on rw01)
+
 restart the network by disconnecting and reconnecting, using http://IP_of_web_server
+
 you should be able to access the test page.
