@@ -23,4 +23,10 @@ systemctl restart rsyslog
 
 netstat -tupan | grep 514
 
+### Testing rsyslog
+
+tail -f /var/log/messages 
+
+(look at web01 for rest of instructions)
+
 
