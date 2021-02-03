@@ -23,7 +23,9 @@ user.notice @172.16.50.5
 
 ### Testing rsyslog
 note: you have to tail -f /var/log/messages on log01 first
+
 sudo systemctl restart rsyslog
+
 logger -t test TESTING
 
 
