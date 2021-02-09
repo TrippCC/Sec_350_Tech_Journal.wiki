@@ -57,3 +57,36 @@ you can "cat" the type of log and see all similar logs for example:
 cat /var/log/remote-syslog/web01-mason/*sshd*.log
 
 this will print out all the log having to do with sshd on web01-mason
+
+### Download and use tree
+sudo yum install tree
+
+to see all the logs in tree format:
+
+tree /var/log/remote-syslog/
+
+use command shown in the previous step to show the login.log file from fw1-mason
+
+### Splunk
+to obtain it use a get from the web server 10.0.17.3:
+
+wget -c HTTP://10.0.17.3/sec350/splunk-8.0.5.rpm
+
+install it:
+
+rpm -ivh splunk-8.0.5.rpm
+
+Start splunk:
+
+cd /opt/splunk/bin
+
+./splunk start --accept-license
+
+(make sure to remember your password)
+
+./splunk enable boot-start
+
+make sure to add 8000/tcp on to the firewall
+
+access the webpage on rw01 by using 172.16.50.5:8000
+
