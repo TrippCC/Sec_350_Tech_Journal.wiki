@@ -23,6 +23,8 @@ vi sec350.conf
 
 user.notice @172.16.50.5
 
+authpriv.*  @172.16.50.5
+
 :wq to exit vi
 
 ### Testing rsyslog
