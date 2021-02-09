@@ -47,3 +47,13 @@ ruleset(name="RemoteDevice"){
 ### Searching for log with parameters
 cat /var/log/remote-syslog/web01-mason/2021.02.09.SEC350.log
       ^path of log file     ^remote device   ^date the log was filed
+
+### Showing permissions of log files on remote devices
+ls -l /var/log/remote-syslog/web01-mason/
+
+this will bring up a list of the type of logs that are logged.
+you can "cat" the type of log and see all similar logs for example:
+
+cat /var/log/remote-syslog/web01-mason/*sshd*.log
+
+this will print out all the log having to do with sshd on web01-mason
