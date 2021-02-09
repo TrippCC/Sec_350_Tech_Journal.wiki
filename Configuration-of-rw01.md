@@ -38,3 +38,22 @@ Gateway: 10.0.17.1xx (the last 2 numbers of the IP address of the connection on 
 restart the network by disconnecting and reconnecting, using http://IP_of_web_server
 
 you should be able to access the test page.
+
+### Splunk
+accessing Splunk:
+
+172.16.50.5:8000
+
+Adding data to Splunk:
+
+Settings → Data Inputs → Files and Directories → New Local File and Directory
+
+file or directory: /var/log/remote-syslog
+
+Make sure you: 
+
+Select a source type of of Operating System->linux_messages_syslog
+
+Select segment 4 of the log path to be the host name example:  /var/log/remote-syslog/hostname.
+
+Create a new index called remote-syslog
