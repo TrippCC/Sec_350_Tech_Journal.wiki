@@ -26,6 +26,7 @@ user.notice @172.16.50.5
 authpriv.*  @172.16.50.5
 
 :wq to exit vi
+systemctl restart rsyslog
 
 ### Testing rsyslog
 
