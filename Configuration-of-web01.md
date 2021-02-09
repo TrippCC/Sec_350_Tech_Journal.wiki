@@ -33,6 +33,9 @@ sudo systemctl restart rsyslog
 
 logger -t test TESTING
 
+in subsequent tests you just have to restart rsyslog and use something similar to the above command for example:
+
+logger -t SEC350 Testing from Web01 to Log01 with Custom RsysLog Config
 
 
 
