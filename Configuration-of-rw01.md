@@ -57,3 +57,9 @@ Select a source type of of Operating System->linux_messages_syslog
 Select segment 4 of the log path to be the host name example:  /var/log/remote-syslog/hostname.
 
 Create a new index called remote-syslog
+
+### Searching on Splunk
+
+Apps > Search and Reporting
+
+Search: index="remote-syslog" process=sshd "fw1-mason" OR "web01-mason"
