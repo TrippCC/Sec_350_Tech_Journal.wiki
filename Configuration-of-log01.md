@@ -19,6 +19,8 @@ uncomment:
 #$ModLoad imtcp
 #$InputTCPServerRun 514
 
+these will need to be re-commented when you use custom rsyslog config
+
 systemctl restart rsyslog
 
 netstat -tupan | grep 514
