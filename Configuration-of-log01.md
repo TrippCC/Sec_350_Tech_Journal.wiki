@@ -29,4 +29,17 @@ tail -f /var/log/messages
 
 (look at web01 for rest of instructions)
 
+### Custom Configuration for logs
+
+go to /etc/rsyslog.d and create a new file called 03-sec350.conf and enter this in:
+
+module(load="imudp")
+input(type="imudp" port="514" ruleset="RemoteDevice")
+template(name="DynFile" type="string"
+	string="/var/log/remote-syslog/%HOSTNAME%/%$YEAR%.%$MONTH%.%$DAY%.%PROGRAMNAME%.log"
+)
+ruleset(name="RemoteDevice"){
+	action(type="omfile" dynaFile="DynFile")
+}
+
 
