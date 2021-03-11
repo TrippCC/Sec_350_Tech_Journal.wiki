@@ -189,6 +189,8 @@ save
 
 ### LAN-to-DMZ
 
+(repeat "setting up firewalls between zones" for this firewall)
+
 set firewall name LAN-to-DMZ rule 10 action accept
 
 set firewall name LAN-to-DMZ rule 10 destination address 172.16.50.3
@@ -200,3 +202,27 @@ set firewall name LAN-to-DMZ rule 10 protocol tcp
 commit
 
 save
+
+### LAN-to-WAN
+
+(repeat "setting up firewalls between zones" for this firewall)
+
+set firewall name LAN-to-WAN rule 10 action accept
+
+commit
+
+save
+
+### WAN-to-LAN 
+(repeat "setting up firewalls between zones" for this firewall)
+
+set firewall name WAN-to-LAN rule 10 action accept 
+
+set firewall name WAN-to-LAN rule 10 state established enable
+
+commit
+
+save
+
+
+
