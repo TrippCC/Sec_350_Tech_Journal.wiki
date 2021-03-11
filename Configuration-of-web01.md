@@ -21,7 +21,7 @@ cd /etc/rsyslog.d
 
 vi sec350.conf
 
-user.notice @172.16.50.5
+user.notice @172.16.50.5 (IP address of log01 at this time)
 
 authpriv.*  @172.16.50.5
 
