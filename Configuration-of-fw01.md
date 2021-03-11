@@ -63,7 +63,7 @@ save
 
 exit
 
-### Configuring fw01 for NAT and DNZ Forwarding on fw01:
+### Configuring fw01 for NAT and DMZ Forwarding on fw01:
 
 configure
 
