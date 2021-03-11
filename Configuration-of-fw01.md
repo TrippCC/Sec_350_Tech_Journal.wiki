@@ -112,5 +112,11 @@ commit
 
 save
 
+###Setting static routes
+
+set protocols static route 172.16.200.0/28 next-hop 172.16.150.3
+
+(this should all web to ping the "new" log location)
+
 
 
