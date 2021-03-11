@@ -26,11 +26,12 @@ user.notice @172.16.50.5 (IP address of log01 at this time)
 authpriv.*  @172.16.50.5
 
 :wq to exit vi
+
 systemctl restart rsyslog
 
 ### Testing rsyslog
 
-note: you have to tail -f /var/log/messages on log01 first
+note: you have to "tail -f /var/log/messages" on log01 first
 
 sudo systemctl restart rsyslog
 
