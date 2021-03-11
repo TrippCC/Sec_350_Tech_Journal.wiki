@@ -89,6 +89,20 @@ commit
 
 save
 
+### Send logs to log01
+
+set system syslog host <IP_of_Log01> facility authpriv level info
+
+commit
+
+save
+
+exit
+
+exit
+
+log in again and put wrong password to see if logs have shown up
+
 ### Enable SSH login on fw01
 
 set service ssh listen-address 10.0.17.144
