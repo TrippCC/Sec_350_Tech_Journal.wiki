@@ -24,7 +24,7 @@ uncomment:
 
 #$ModLoad imudp
 
-#UDPServerRun 514
+#$UDPServerRun 514
 
 #$ModLoad imtcp
 
