@@ -62,6 +62,9 @@ ruleset(name="RemoteDevice"){
 	action(type="omfile" dynaFile="DynFile")
 
 }
+restart rsyslog
+
+repeat logger test from web01
 
 ### Searching for log with parameters
 cat /var/log/remote-syslog/web01-mason/2021.02.09.SEC350.log
