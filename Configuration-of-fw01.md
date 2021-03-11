@@ -89,6 +89,7 @@ commit
 
 save
 
+(You will also need to do this for LAN to WAN)
 ### Send logs to log01
 
 set system syslog host <IP_of_Log01> facility authpriv level info
