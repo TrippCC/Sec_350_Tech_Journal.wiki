@@ -41,6 +41,7 @@ netstat -tupan | grep 514
 tail -f /var/log/messages 
 
 (look at web01 for rest of instructions)
+tail /var/log/messages (use this to see if your test message worked)
 
 ### Custom Configuration for logs
 
