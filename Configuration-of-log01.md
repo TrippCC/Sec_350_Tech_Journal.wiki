@@ -88,9 +88,13 @@ to see all the logs in tree format:
 
 tree /var/log/remote-syslog/
 
-use command shown in the previous step to show the login.log file from fw1-mason
+use the command shown in the previous step to show the login.log file from fw1-mason
 
 cat /var/log/remote-syslog/fw1-mason/*login.log
+
+cd /var/log/remote-syslog
+
+ls to see if all servers are there (fw01,fw-mgmt,web01) if they are not there make sure they are sending their logs to the correct location and restart rsyslog. In addition, you can log out and log in with incorrect credentials to generate logs.
 
 ### Splunk
 to obtain it use a get from the web server 10.0.17.3:
