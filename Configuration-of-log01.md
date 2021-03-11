@@ -90,6 +90,8 @@ tree /var/log/remote-syslog/
 
 use command shown in the previous step to show the login.log file from fw1-mason
 
+cat /var/log/remote-syslog/fw1-mason/*login.log
+
 ### Splunk
 to obtain it use a get from the web server 10.0.17.3:
 
