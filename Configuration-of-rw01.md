@@ -11,6 +11,12 @@ use ENTER to give the default values when asked the given questions.
 
 use "usermod -aG sudo mason" to put your user in the sudo group
 
+### Configuring Hostname
+
+hostnamectl set-hostname rw01-mason
+
+reboot
+
 ### Configuring Network Connectivity:
 
 click on the icon in the upper left corner and find advanced network configurations
