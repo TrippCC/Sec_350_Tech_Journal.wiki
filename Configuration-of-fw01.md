@@ -13,12 +13,18 @@ this is where the process of using "configure", statement, "commit", "save", "ex
 setting hostname:
 
 configure
+
 set system host-name fw1-yourname
+
 commit
+
 save
+
 exit 
 
+
 ### Configuring the network adapters on fw01
+
 use the "show interfaces" command to show you all the interface on the system
 
 eth0 might be setup to use dhcp, if so use:
@@ -70,6 +76,7 @@ set nat source rule 10 source address 172.16.50.0/29
 set nat source rule 10 translation address masquerade
 
 commit
+
 save
 
 show nat source rule 10 
